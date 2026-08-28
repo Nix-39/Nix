@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robin Boqvist – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Robin Boqvist</h1>
+    <p>Systemutvecklare under utbildning</p>
+    <nav>
+      <a href="#om-mig">Om mig</a>
+      <a href="#fardigheter">Färdigheter</a>
+      <a href="#projekt">Projekt</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section id="om-mig">
+    <h2>Om mig</h2>
+    <p>Examinerad IT-säkerhetsutvecklare som nu läser vidare till Systemutvecklare.<br>
+    Jag ser en stark koppling mellan dessa två riktningar för att sikta mot en roll som DevSecOps.</p>
+  </section>
+
+  <section id="fardigheter">
+    <h2>Färdigheter</h2>
+
+    <h3>Säkerhet</h3>
+    <ul>
+      <li>Nätverkssäkerhet (CompTIA Security+)</li>
+      <li>Hotmodellering</li>
+      <li>Sårbarhetsskanning</li>
+      <li>Kryptering</li>
+      <li>CIA-triaden &amp; AAA</li>
+    </ul>
+
+    <h3>Ramverk &amp; standarder</h3>
+    <ul>
+      <li>ISO 27001</li>
+      <li>NIS2</li>
+      <li>NIST CSF</li>
+    </ul>
+
+    <h3>Infrastruktur &amp; drift</h3>
+    <ul>
+      <li>Windows Server / Active Directory</li>
+      <li>Linux</li>
+      <li>Azure / M365</li>
+      <li>Cisco-nätverk</li>
+      <li>Virtualisering</li>
+    </ul>
+
+    <h3>Verktyg &amp; scripting</h3>
+    <ul>
+      <li>Bash</li>
+      <li>PowerShell</li>
+      <li>Python</li>
+    </ul>
+  </section>
+
+  <section id="projekt">
+    <h2>Projekt</h2>
+
+    <div class="card" tabindex="0" role="button" aria-expanded="false">
+      <div class="card-summary">
+        <h3>Verkstadsflow — Hemsidor för bilverkstäder</h3>
+        <p class="card-teaser">Eget bolag som bygger hemsidor åt bilverkstäder — delvis drivet av mina AI-agenter.</p>
+      </div>
+      <div class="card-details">
+        <p>
+          Eget företag där jag bygger hemsidor riktade till bilverkstäder.
+          Utöver kundleveranserna driver jag verksamheten delvis med hjälp av
+          mina AI-agenter (se Jarvis nedan) — en webbdesigner-agent för
+          utvecklingsarbete och en leadgenereringsagent för att hitta och
+          kontakta potentiella kunder.
+        </p>
+        <p><strong>Tech:</strong> Webbutveckling, eget bolag med F-skatt</p>
+        <p><a href="https://www.verkstadsflow.se" target="_blank" rel="noopener">Besök verkstadsflow.se →</a></p>
+      </div>
+      <button class="card-close" aria-label="Stäng">✕</button>
+    </div>
+
+    <div class="card" tabindex="0" role="button" aria-expanded="false">
+      <div class="card-summary">
+        <h3>Jarvis — Multi-agent AI-assistent</h3>
+        <p class="card-teaser">Ett hemmabyggt multi-agentsystem i Python som stöttar allt från studier till content.</p>
+      </div>
+      <div class="card-details">
+        <p>
+          Ett hemmabyggt AI-assistentsystem i Python, uppbyggt kring en
+          orchestrator som koordinerar sex specialiserade agenter för olika
+          delar av min vardag och verksamhet. Just nu pågår arbete med att
+          implementera en minnesdatabas så systemet kan hålla kontext över tid.
+        </p>
+        <ul>
+          <li><strong>Studieagent</strong> — stöttar vidareutbildning och kompetensutveckling utanför skolan</li>
+          <li><strong>Webbdesigner-agent</strong> — arbetar med hemsidor åt kunder via mitt bolag</li>
+          <li><strong>Leadgenerator</strong> — tar fram och skapar kontakt med potentiella kunder</li>
+          <li><strong>Karriäragent</strong> — hjälper till med CV, personligt brev och jobbansökningar</li>
+          <li><strong>Social Media Manager</strong> — planerar och sköter sociala medier</li>
+          <li><strong>Content Creator</strong> — stöttar produktion av innehåll till YouTube-kanalerna</li>
+        </ul>
+        <p><strong>Tech:</strong> Python, multi-agent-arkitektur, orchestrator-pattern</p>
+        <p><strong>Status:</strong> Pågående — nästa steg är minneshantering och röststyrning</p>
+      </div>
+      <button class="card-close" aria-label="Stäng">✕</button>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+
+    <div class="card" tabindex="0" role="button" aria-expanded="false">
+      <div class="card-summary">
+        <h3>Ta kontakt</h3>
+        <p class="card-teaser">Mejl, telefon och LinkedIn — allt på ett ställe.</p>
+      </div>
+      <div class="card-details">
+        <p><a href="mailto:robin-nix-83@hotmail.com">Skicka mejl</a></p>
+        <p><a href="tel:+46704793979">Ring eller SMS: 070-479 39 79</a></p>
+        <p><a href="https://linkedin.com/in/robinnix83" target="_blank" rel="noopener">LinkedIn-profil</a></p>
+      </div>
+      <button class="card-close" aria-label="Stäng">✕</button>
+    </div>
+  </section>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
